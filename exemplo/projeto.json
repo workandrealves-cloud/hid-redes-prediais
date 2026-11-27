@@ -1,0 +1,16 @@
+{
+  "nome": "Moradia exemplo",
+  "concelho": "Lisboa",
+  "pressao_disponivel_kPa": 300,
+  "periodo_retorno": 5,
+  "pisos": [
+    "piso0.dxf",
+    "piso1.dxf"
+  ],
+  "materiais": {
+    "AF": "MC",
+    "AQ": "MC",
+    "ESG": "PVC",
+    "PLV": "PVC"
+  }
+}

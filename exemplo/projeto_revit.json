@@ -1,0 +1,1218 @@
+{
+ "niveis": [
+  {
+   "nome": "Piso 0",
+   "cota": 0.0
+  },
+  {
+   "nome": "Piso 1",
+   "cota": 3.0
+  }
+ ],
+ "materiais": {
+  "MC": {
+   "desc": "Multicamada PEX-Al-PEX",
+   "serie": [
+    [
+     16,
+     12.0
+    ],
+    [
+     20,
+     16.0
+    ],
+    [
+     26,
+     20.0
+    ],
+    [
+     32,
+     26.0
+    ],
+    [
+     40,
+     33.0
+    ],
+    [
+     50,
+     42.0
+    ],
+    [
+     63,
+     54.0
+    ]
+   ]
+  },
+  "PVC": {
+   "desc": "PVC-U (EN 1329 interior / EN 1401 SN4 enterrado)",
+   "serie": [
+    [
+     32,
+     26.0
+    ],
+    [
+     40,
+     34.0
+    ],
+    [
+     50,
+     44.0
+    ],
+    [
+     75,
+     69.0
+    ],
+    [
+     90,
+     84.0
+    ],
+    [
+     110,
+     103.6
+    ],
+    [
+     125,
+     118.6
+    ],
+    [
+     160,
+     153.6
+    ],
+    [
+     200,
+     192.2
+    ],
+    [
+     250,
+     240.2
+    ],
+    [
+     315,
+     302.6
+    ]
+   ]
+  }
+ },
+ "tubos": [
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 32,
+   "classe": "",
+   "a": [
+    0.0,
+    0.0,
+    0.3
+   ],
+   "b": [
+    3.0,
+    0.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 32,
+   "classe": "",
+   "a": [
+    3.0,
+    0.0,
+    0.3
+   ],
+   "b": [
+    6.0,
+    0.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 26,
+   "classe": "",
+   "a": [
+    6.0,
+    0.0,
+    0.3
+   ],
+   "b": [
+    9.0,
+    0.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    9.0,
+    0.0,
+    0.3
+   ],
+   "b": [
+    9.0,
+    2.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    9.0,
+    2.0,
+    0.3
+   ],
+   "b": [
+    10.0,
+    2.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    10.0,
+    2.0,
+    0.3
+   ],
+   "b": [
+    10.0,
+    3.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 26,
+   "classe": "",
+   "a": [
+    3.0,
+    0.0,
+    0.3
+   ],
+   "b": [
+    3.0,
+    1.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    3.0,
+    1.0,
+    0.3
+   ],
+   "b": [
+    4.0,
+    1.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    4.0,
+    1.0,
+    0.3
+   ],
+   "b": [
+    5.0,
+    1.0,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 26,
+   "classe": "",
+   "a": [
+    6.0,
+    0.0,
+    0.3
+   ],
+   "b": [
+    6.0,
+    -0.5,
+    0.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    6.0,
+    -0.5,
+    0.35
+   ],
+   "b": [
+    2.8,
+    -0.5,
+    0.35
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    2.8,
+    -0.5,
+    0.35
+   ],
+   "b": [
+    2.8,
+    1.0,
+    0.35
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 26,
+   "classe": "",
+   "a": [
+    6.0,
+    -0.5,
+    0.35
+   ],
+   "b": [
+    9.2,
+    -0.5,
+    0.35
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    9.2,
+    -0.5,
+    0.35
+   ],
+   "b": [
+    9.2,
+    2.0,
+    0.35
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    9.2,
+    2.0,
+    0.35
+   ],
+   "b": [
+    9.2,
+    3.0,
+    0.35
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    9.2,
+    3.0,
+    0.35
+   ],
+   "b": [
+    10.0,
+    3.0,
+    0.35
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 50,
+   "classe": "Ramal individual",
+   "a": [
+    5.0,
+    1.5,
+    -0.31
+   ],
+   "b": [
+    4.0,
+    1.5,
+    -0.33
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 75,
+   "classe": "Ramal coletivo",
+   "a": [
+    4.0,
+    1.5,
+    -0.33
+   ],
+   "b": [
+    3.0,
+    1.5,
+    -0.35
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 75,
+   "classe": "Ramal coletivo",
+   "a": [
+    3.0,
+    1.5,
+    -0.35
+   ],
+   "b": [
+    3.0,
+    -2.0,
+    -0.42
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 40,
+   "classe": "Ramal individual",
+   "a": [
+    9.0,
+    2.3,
+    -0.454
+   ],
+   "b": [
+    10.0,
+    2.3,
+    -0.474
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 40,
+   "classe": "Ramal individual",
+   "a": [
+    10.0,
+    3.2,
+    -0.456
+   ],
+   "b": [
+    10.0,
+    2.3,
+    -0.474
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 90,
+   "classe": "Ramal coletivo",
+   "a": [
+    10.0,
+    2.3,
+    -0.474
+   ],
+   "b": [
+    10.0,
+    -2.0,
+    -0.56
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESGC",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 110,
+   "classe": "Coletor predial",
+   "a": [
+    3.0,
+    -2.0,
+    -0.42
+   ],
+   "b": [
+    10.0,
+    -2.0,
+    -0.56
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESGC",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 110,
+   "classe": "Coletor predial",
+   "a": [
+    10.0,
+    -2.0,
+    -0.56
+   ],
+   "b": [
+    11.0,
+    -2.0,
+    -0.58
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESGC",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 110,
+   "classe": "Coletor predial",
+   "a": [
+    11.0,
+    -2.0,
+    -0.58
+   ],
+   "b": [
+    12.0,
+    -2.0,
+    -0.6
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESGC",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 110,
+   "classe": "Coletor predial",
+   "a": [
+    11.0,
+    1.0,
+    -0.52
+   ],
+   "b": [
+    11.0,
+    -2.0,
+    -0.58
+   ],
+   "nivel": "Piso 0",
+   "pend": 2.0
+  },
+  {
+   "sis": "PLVC",
+   "fam": "PLV",
+   "mat": "PVC",
+   "dn": 110,
+   "classe": "Coletor predial",
+   "a": [
+    1.0,
+    2.0,
+    -0.44
+   ],
+   "b": [
+    1.0,
+    -3.0,
+    -0.49
+   ],
+   "nivel": "Piso 0",
+   "pend": 1.0
+  },
+  {
+   "sis": "PLVC",
+   "fam": "PLV",
+   "mat": "PVC",
+   "dn": 110,
+   "classe": "Coletor predial",
+   "a": [
+    1.0,
+    -3.0,
+    -0.49
+   ],
+   "b": [
+    12.0,
+    -3.0,
+    -0.6
+   ],
+   "nivel": "Piso 0",
+   "pend": 1.0
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 26,
+   "classe": "",
+   "a": [
+    9.0,
+    0.0,
+    3.3
+   ],
+   "b": [
+    9.0,
+    2.0,
+    3.3
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    9.0,
+    2.0,
+    3.3
+   ],
+   "b": [
+    9.0,
+    3.0,
+    3.3
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    9.0,
+    2.0,
+    3.3
+   ],
+   "b": [
+    10.0,
+    2.0,
+    3.3
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    10.0,
+    2.0,
+    3.3
+   ],
+   "b": [
+    10.0,
+    3.5,
+    3.3
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    9.0,
+    0.0,
+    3.3
+   ],
+   "b": [
+    6.0,
+    0.0,
+    3.3
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    6.0,
+    0.0,
+    3.3
+   ],
+   "b": [
+    6.0,
+    2.0,
+    3.3
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    9.2,
+    -0.5,
+    3.35
+   ],
+   "b": [
+    9.2,
+    2.0,
+    3.35
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    9.2,
+    2.0,
+    3.35
+   ],
+   "b": [
+    9.2,
+    3.0,
+    3.35
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    9.2,
+    2.0,
+    3.35
+   ],
+   "b": [
+    10.2,
+    2.0,
+    3.35
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 20,
+   "classe": "",
+   "a": [
+    10.2,
+    2.0,
+    3.35
+   ],
+   "b": [
+    10.2,
+    3.5,
+    3.35
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    9.2,
+    -0.5,
+    3.35
+   ],
+   "b": [
+    6.2,
+    -0.5,
+    3.35
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 16,
+   "classe": "",
+   "a": [
+    6.2,
+    -0.5,
+    3.35
+   ],
+   "b": [
+    6.2,
+    2.0,
+    3.35
+   ],
+   "nivel": "Piso 1",
+   "pend": null
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 90,
+   "classe": "Ramal coletivo",
+   "a": [
+    10.0,
+    1.0,
+    2.77
+   ],
+   "b": [
+    11.0,
+    1.0,
+    2.75
+   ],
+   "nivel": "Piso 1",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 90,
+   "classe": "Ramal coletivo",
+   "a": [
+    10.0,
+    2.3,
+    2.796
+   ],
+   "b": [
+    10.0,
+    1.0,
+    2.77
+   ],
+   "nivel": "Piso 1",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 75,
+   "classe": "Ramal coletivo",
+   "a": [
+    9.0,
+    2.3,
+    2.816
+   ],
+   "b": [
+    10.0,
+    2.3,
+    2.796
+   ],
+   "nivel": "Piso 1",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 40,
+   "classe": "Ramal individual",
+   "a": [
+    9.0,
+    3.0,
+    2.83
+   ],
+   "b": [
+    9.0,
+    2.3,
+    2.816
+   ],
+   "nivel": "Piso 1",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 50,
+   "classe": "Ramal individual",
+   "a": [
+    10.0,
+    3.5,
+    2.82
+   ],
+   "b": [
+    10.0,
+    2.3,
+    2.796
+   ],
+   "nivel": "Piso 1",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 50,
+   "classe": "Ramal individual",
+   "a": [
+    6.0,
+    1.0,
+    2.85
+   ],
+   "b": [
+    10.0,
+    1.0,
+    2.77
+   ],
+   "nivel": "Piso 1",
+   "pend": 2.0
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 50,
+   "classe": "Ramal individual",
+   "a": [
+    6.0,
+    2.3,
+    2.876
+   ],
+   "b": [
+    6.0,
+    1.0,
+    2.85
+   ],
+   "nivel": "Piso 1",
+   "pend": 2.0
+  },
+  {
+   "sis": "PLV",
+   "fam": "PLV",
+   "mat": "PVC",
+   "dn": 75,
+   "classe": "Ramal individual",
+   "a": [
+    2.0,
+    2.0,
+    2.71
+   ],
+   "b": [
+    1.0,
+    2.0,
+    2.7
+   ],
+   "nivel": "Piso 1",
+   "pend": 1.0
+  },
+  {
+   "sis": "AF",
+   "fam": "AF",
+   "mat": "MC",
+   "dn": 26,
+   "classe": "",
+   "a": [
+    9.0,
+    0.0,
+    0.3
+   ],
+   "b": [
+    9.0,
+    0.0,
+    3.3
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "AQ",
+   "fam": "AQ",
+   "mat": "MC",
+   "dn": 26,
+   "classe": "",
+   "a": [
+    9.2,
+    -0.5,
+    0.35
+   ],
+   "b": [
+    9.2,
+    -0.5,
+    3.35
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "ESG",
+   "fam": "ESG",
+   "mat": "PVC",
+   "dn": 90,
+   "classe": "Tubo de queda",
+   "a": [
+    11.0,
+    1.0,
+    2.75
+   ],
+   "b": [
+    11.0,
+    1.0,
+    -0.52
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  },
+  {
+   "sis": "PLV",
+   "fam": "PLV",
+   "mat": "PVC",
+   "dn": 75,
+   "classe": "Tubo de queda",
+   "a": [
+    1.0,
+    2.0,
+    2.7
+   ],
+   "b": [
+    1.0,
+    2.0,
+    -0.44
+   ],
+   "nivel": "Piso 0",
+   "pend": null
+  }
+ ],
+ "aparelhos": [
+  {
+   "tipo": "ESQ",
+   "nome": "Esquentador / caldeira",
+   "nivel": "Piso 0",
+   "pos": [
+    6.0,
+    -0.5,
+    0.0
+   ]
+  },
+  {
+   "tipo": "LL",
+   "nome": "Pia lava-louca",
+   "nivel": "Piso 0",
+   "pos": [
+    3.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "tipo": "MLL",
+   "nome": "Maquina de lavar louca",
+   "nivel": "Piso 0",
+   "pos": [
+    4.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "tipo": "MLR",
+   "nome": "Maquina de lavar roupa",
+   "nivel": "Piso 0",
+   "pos": [
+    5.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "tipo": "LV",
+   "nome": "Lavatorio individual",
+   "nivel": "Piso 0",
+   "pos": [
+    9.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "tipo": "BR",
+   "nome": "Bacia de retrete c/ autoclismo",
+   "nivel": "Piso 0",
+   "pos": [
+    10.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "tipo": "CH",
+   "nome": "Chuveiro individual",
+   "nivel": "Piso 0",
+   "pos": [
+    10.0,
+    3.0,
+    0.0
+   ]
+  },
+  {
+   "tipo": "LV",
+   "nome": "Lavatorio individual",
+   "nivel": "Piso 1",
+   "pos": [
+    9.0,
+    2.0,
+    3.0
+   ]
+  },
+  {
+   "tipo": "BD",
+   "nome": "Bide",
+   "nivel": "Piso 1",
+   "pos": [
+    9.0,
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "tipo": "BR",
+   "nome": "Bacia de retrete c/ autoclismo",
+   "nivel": "Piso 1",
+   "pos": [
+    10.0,
+    2.0,
+    3.0
+   ]
+  },
+  {
+   "tipo": "BA",
+   "nome": "Banheira",
+   "nivel": "Piso 1",
+   "pos": [
+    10.0,
+    3.5,
+    3.0
+   ]
+  },
+  {
+   "tipo": "RC",
+   "nome": "Ralo de cobertura",
+   "nivel": "Piso 1",
+   "pos": [
+    2.0,
+    2.0,
+    3.0
+   ]
+  },
+  {
+   "tipo": "PERS1",
+   "nome": "Lavatorio duplo",
+   "nivel": "Piso 1",
+   "pos": [
+    6.0,
+    2.0,
+    3.0
+   ]
+  }
+ ]
+}
